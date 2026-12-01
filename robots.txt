@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://riseofthrones.com/sitemap.xml
